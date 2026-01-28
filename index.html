@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Click the Penguin 🐧</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Click the Penguin! 🐧</h1>
+
+        <div class="stats">
+            <div class="stat">
+                <span class="stat-label">Total Clicks:</span>
+                <span id="totalClicks" class="stat-value">0</span>
+            </div>
+            <div class="stat">
+                <span class="stat-label">Total ETH:</span>
+                <span id="totalEth" class="stat-value">0</span>
+            </div>
+        </div>
+
+        <div class="penguin-container">
+            <div id="penguin" class="penguin">
+                🐧
+            </div>
+        </div>
+
+        <div class="controls">
+            <div class="slider-container">
+                <label for="ethAmount">Tip Amount:</label>
+                <input type="range" id="ethAmount" min="0.0001" max="0.1" step="0.0001" value="0.01">
+                <div class="amount-display">
+                    <span id="ethValue">0.01</span> ETH
+                    <span class="usd-estimate">≈ $<span id="usdValue">30</span></span>
+                </div>
+            </div>
+
+            <button id="connectWallet" class="btn btn-connect">Connect Wallet</button>
+            <button id="clickButton" class="btn btn-click" disabled>Click Penguin!</button>
+        </div>
+
+        <div id="walletAddress" class="wallet-address"></div>
+        <div id="message" class="message"></div>
+    </div>
+
+    <script src="https://cdn.ethers.io/lib/ethers-5.7.2.umd.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

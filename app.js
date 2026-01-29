@@ -1,5 +1,5 @@
 // Contract configuration - UPDATE THESE AFTER DEPLOYMENT
-const CONTRACT_ADDRESS = "0xf2cac95b2e95756e25EAf698F94638E591dE69F6";
+const CONTRACT_ADDRESS = "0xFA9C868Fc409E21C076Bc8f9788BD6321c81093D";
 const CONTRACT_ABI = [
     "function clickPenguin() public payable",
     "function getClickCount() public view returns (uint256)",
@@ -186,3 +186,4 @@ function showMessage(message, type) {
         }, 5000);
     }
 }
+
